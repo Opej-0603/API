@@ -1,4 +1,4 @@
-const apiKey = "75975a6835a90a6b6f5cd21fb290c8dd";
+const apiKey = process.env.API_KEY; // Replace with your OpenWeatherMap API key
 
 const searchBtn = document.getElementById("searchBtn");
 const weatherResult = document.getElementById("weatherResult");
